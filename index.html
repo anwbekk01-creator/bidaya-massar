@@ -1,0 +1,148 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>بداية مسار — خطوة نحو الاستقلال المهني</title>
+<link rel="manifest" href="manifest.json">
+<meta name="theme-color" content="#4aa3df">
+<style>
+:root{
+  --blue:#4aa3df; --green:#2e9e63; --yellow:#f1c40f; --white:#ffffff; --dark:#233044; --accent-red:#c0392b;
+  --radius:14px;
+}
+*{box-sizing:border-box;font-family: 'Noto Sans Arabic', system-ui, sans-serif; }
+html,body{height:100%;margin:0;background:linear-gradient(180deg,var(--blue),var(--green));color:var(--dark);}
+.app{max-width:480px;margin:0 auto;background:transparent;min-height:100vh;padding:18px;}
+.header{display:flex;gap:12px;align-items:center;justify-content:space-between;color:var(--white);}
+.brand{display:flex;gap:10px;align-items:center}
+.logo{width:56px;height:56px;border-radius:12px;background:linear-gradient(135deg,var(--white),rgba(255,255,255,0.08));display:flex;align-items:center;justify-content:center;font-weight:700;color:var(--dark);position:relative}
+.logo .dot{position:absolute;right:6px;top:6px;width:10px;height:10px;border-radius:50%;background:var(--accent-red)}
+.title h1{margin:0;font-size:18px}
+.title p{margin:0;font-size:12px;opacity:0.95}
+.banner{margin-top:18px;background:rgba(255,255,255,0.12);padding:16px;border-radius:16px;color:var(--white)}
+.banner h2{margin:0 0 6px 0;font-size:20px}
+.cards{display:grid;grid-template-columns:repeat(2,1fr);gap:10px;margin-top:12px}
+.card{background:var(--white);border-radius:12px;padding:12px;min-height:86px;display:flex;flex-direction:column;justify-content:space-between;box-shadow:0 6px 18px rgba(0,0,0,0.08)}
+.card h3{margin:0;font-size:14px;color:var(--dark)}
+.card p{margin:6px 0 0 0;font-size:12px;color:#666}
+.cta{display:flex;gap:10px;margin-top:12px}
+.btn{flex:1;padding:10px;border-radius:10px;border:none;font-weight:700;cursor:pointer}
+.btn.primary{background:var(--yellow);color:var(--dark)}
+.btn.ghost{background:transparent;border:2px solid rgba(255,255,255,0.14);color:var(--white)}
+
+.section{background:var(--white);color:var(--dark);border-radius:16px;padding:12px;margin-top:14px}
+.list-item{display:flex;gap:10px;align-items:center;padding:10px;border-radius:10px;background:#f7f9fb;margin-bottom:8px}
+.small{font-size:13px;color:#333}
+
+.footer{color:rgba(255,255,255,0.9);text-align:center;margin-top:18px;font-size:13px;padding-bottom:20px}
+.icon-circle{width:44px;height:44px;border-radius:10px;background:linear-gradient(135deg,var(--blue),var(--green));display:flex;align-items:center;justify-content:center;color:var(--white);font-weight:700}
+
+@media(min-width:600px){
+  body{background:var(--white);}
+  .app{background:var(--white);border-radius:16px;padding:22px;margin:24px auto;box-shadow:0 10px 30px rgba(0,0,0,0.08);}
+  .header{color:var(--dark)}
+  .banner{background:linear-gradient(90deg,var(--blue),var(--green));color:var(--white)}
+  .card{background:#fff}
+}
+
+</style>
+</head>
+<body>
+<div class="app" role="application" aria-label="منصة بداية مسار">
+  <header class="header">
+    <div class="brand">
+      <div class="logo" aria-hidden="true">ب<span class="dot"></span></div>
+      <div class="title"><h1>بداية مسار</h1><p>خطوة نحو الاستقلال المهني</p></div>
+    </div>
+    <div aria-hidden="true" style="opacity:0.95">🇩🇿</div>
+  </header>
+
+  <main>
+    <div class="banner" role="region" aria-label="مقدمة">
+      <h2>مرحبا بك في منصة "بداية مسار"</h2>
+      <p class="small">منصة لتأهيل وتمكين ذوي الإعاقة الذهنية مهنياً — تعلم، تطور، وادمج.</p>
+      <div class="cta">
+        <button class="btn primary" onclick="openPage('training')">ابدأ التعلّم</button>
+        <button class="btn ghost" onclick="openPage('register')">تسجيل الدخول</button>
+      </div>
+    </div>
+
+    <div class="cards" role="navigation" aria-label="أقسام">
+      <div class="card" onclick="openPage('training')" style="cursor:pointer">
+        <div style="display:flex;gap:10px;align-items:center"><div class="icon-circle">🎓</div><h3>التكوين المهني</h3></div>
+        <p>خياطة بسيطة، طين ورمل، تغليف، بستنة، تربية حيوانات وطيور.</p>
+      </div>
+      <div class="card" onclick="openPage('products')" style="cursor:pointer">
+        <div style="display:flex;gap:10px;align-items:center"><div class="icon-circle">🛍️</div><h3>تسويق المنتوجات</h3></div>
+        <p>عرض وطلب منتجات المتدربين بسهولة عبر واتساب.</p>
+      </div>
+      <div class="card" onclick="openPage('support')" style="cursor:pointer">
+        <div style="display:flex;gap:10px;align-items:center"><div class="icon-circle">💬</div><h3>الدعم النفسي</h3></div>
+        <p>نصائح يومية وجلسات متابعة مع الأخصائيين.</p>
+      </div>
+      <div class="card" onclick="openPage('jobs')" style="cursor:pointer">
+        <div style="display:flex;gap:10px;align-items:center"><div class="icon-circle">💼</div><h3>فرص العمل</h3></div>
+        <p>عروض تدريب-عمل مرافقة للاندماج.</p>
+      </div>
+    </div>
+
+    <section id="page" class="section" aria-live="polite">
+      <!-- dynamic content -->
+      <h3>نبذة سريعة</h3>
+      <p class="small">اضغط على أي قسم للتصفح. هذه نسخة تجريبية محلية تعمل كمنصة مثبتة.</p>
+    </section>
+  </main>
+
+  <div class="footer">منصة جزائرية لتمكين ذوي الإعاقة ذهنياً مهنياً — © بداية مسار</div>
+</div>
+
+<script>
+const data = {
+  training: [
+    {id:'t1',title:'خياطة بسيطة',desc:'دروس مصوّرة ومهام سهلة لتعلم الخياطة البسيطة.'},
+    {id:'t2',title:'طين ورمل',desc:'أعمال فنية يدوية بسيطة من الطين والرمل.'},
+    {id:'t3',title:'تغليف',desc:'طرق تغليف بسيطة توفر فرص بيع أفضل.'},
+    {id:'t4',title:'بستنة',desc:'مبادئ البستنة وزراعة نباتات منزلية.'},
+    {id:'t5',title:'تربية الحيوانات والطيور',desc:'أساسيات الرعاية والتغذية.'}
+  ],
+  products: [
+    {id:'p1',title:'حقيبة خياطة',price:'1500 دج',desc:'حقيبة يدوية بسيطة',contact:'+2136XXXXXXXX'},
+    {id:'p2',title:'وعاء طيني',price:'800 دج',desc:'وعاء مصنوع من الطين',contact:'+2136XXXXXXXX'}
+  ],
+  jobs: [
+    {id:'j1',title:'تدريب-عمل محلي',employer:'مشروع حرفي',desc:'تدريب مع إدماج أولي'}
+  ]
+};
+
+function openPage(name){
+  const el = document.getElementById('page');
+  if(name==='training'){
+    el.innerHTML = '<h3>التكوين المهني</h3>' + data.training.map(t=>`<div class="list-item"><div style="flex:1"><strong>${t.title}</strong><p class="small">${t.desc}</p></div><button class="btn primary" onclick="markDone(\''+t.id+'\')">أنجزت المهمة ✅</button></div>`).join('');
+  } else if(name==='products'){
+    el.innerHTML = '<h3>منتوجات المتدربين</h3>' + data.products.map(p=>`<div class="list-item"><div style="flex:1"><strong>${p.title}</strong><p class="small">${p.desc} — ${p.price}</p></div><button class="btn primary" onclick="contactWhatsApp(\''+p.contact+'\')">تواصل عبر واتساب</button></div>`).join('');
+  } else if(name==='support'){
+    el.innerHTML = '<h3>الدعم النفسي</h3><div class="list-item"><div style="flex:1"><strong>نصيحتي اليوم</strong><p class="small">ابدأ يومك بمهمة صغيرة وثناء على الإنجاز.</p></div></div><p class="small">للمراسلة: استخدم صفحة التواصل.</p>';
+  } else if(name==='jobs'){
+    el.innerHTML = '<h3>فرص العمل</h3>' + data.jobs.map(j=>`<div class="list-item"><div style="flex:1"><strong>${j.title}</strong><p class="small">${j.employer} — ${j.desc}</p></div></div>`).join('');
+  } else if(name==='register'){
+    el.innerHTML = `<h3>تسجيل</h3><form onsubmit="event.preventDefault(); alert('تم إرسال الطلب. سنتواصل معك إن شاء الله.');"><div style="display:flex;flex-direction:column;gap:8px;max-width:420px"><input required placeholder="الاسم الكامل" style="padding:10px;border-radius:8px;border:1px solid #ddd"/><input required placeholder="رقم الهاتف" style="padding:10px;border-radius:8px;border:1px solid #ddd"/><select required style="padding:10px;border-radius:8px;border:1px solid #ddd"><option value=''>اختر فئة المستخدم</option><option>مستفيد</option><option>ولي</option><option>مؤطر</option><option>شريك/ممول</option></select><button class="btn primary" type="submit">أرسل</button></div></form>`;
+  } else if(name==='contact'){
+    el.innerHTML = `<h3>تواصل معنا</h3><p class="small">البريد: contact@bidaya-massar.dz (نموذجي)</p><p class="small">هاتف: +213 6XXXXXXXX</p>`;
+  }
+}
+
+function markDone(id){ alert('شكرًا! تم الإبلاغ عن إنجاز المهمة.'); }
+
+function contactWhatsApp(number){
+  const url = 'https://wa.me/' + number.replace('+','').replace(/\s+/g,'');
+  window.open(url,'_blank');
+}
+
+// Service worker registration for PWA
+if('serviceWorker' in navigator){
+  navigator.serviceWorker.register('/service-worker.js').catch(()=>{});
+}
+</script>
+</body>
+</html>
